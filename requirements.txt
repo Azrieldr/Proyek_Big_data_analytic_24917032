@@ -1,0 +1,8 @@
+pyspark == 3.4.1
+geopandas
+pandas
+matplotlib
+shapely
+haversine
+tqdm
+numpy<2
